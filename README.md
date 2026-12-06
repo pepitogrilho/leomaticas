@@ -1,2 +1,2 @@
 # leomaticas
-matematicas for Leo
+matematicas for Leo.
